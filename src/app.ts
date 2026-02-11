@@ -2,6 +2,8 @@ import express from "express";
 import cors from "cors";
 
 import cartRoutes from "./routes/cartRoutes";
+import checkoutRoutes from "./routes/checkoutRoutes";
+
 import productRoutes from "./routes/productRoutes";
 
 const app = express();
@@ -21,5 +23,6 @@ app.get("/", (req, res) => {
 
 app.use("/api/products", productRoutes);
 app.use("/api/cart", cartRoutes);
+app.use("/api/checkout", checkoutRoutes);
 
 export default app;
